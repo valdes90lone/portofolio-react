@@ -4757,3 +4757,98 @@ body :is(h1, h2, h3, h4, h5, h6) span:not(.no-accent) {
 .hero::before {
   z-index: -1;
 }
+
+/* Témoignages — rapprocher les cartes du titre et renforcer la superposition. */
+#testimonials .testimonials-heading {
+  margin-bottom: 28px;
+}
+
+#testimonials .testimonial-stage {
+  position: relative;
+  height: 500px;
+  max-width: 1120px;
+  margin-inline: auto;
+  overflow: visible;
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+#testimonials .testimonial-stage.is-grabbing {
+  cursor: grabbing;
+}
+
+#testimonials .testimonial-card {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(360px, 76%);
+  min-height: 430px;
+  transition:
+    transform .55s cubic-bezier(.22, 1, .36, 1),
+    opacity .4s ease,
+    filter .4s ease;
+}
+
+#testimonials .testimonial-card.is-active {
+  z-index: 3;
+  opacity: 1;
+  filter: none;
+  transform: translate(-50%, -50%) rotate(0deg) scale(1);
+}
+
+#testimonials .testimonial-card.is-prev {
+  z-index: 2;
+  opacity: .62;
+  filter: blur(1px);
+  transform: translate(-72%, -50%) rotate(-7deg) scale(.88);
+}
+
+#testimonials .testimonial-card.is-next {
+  z-index: 1;
+  opacity: .62;
+  filter: blur(1px);
+  transform: translate(-28%, -50%) rotate(7deg) scale(.88);
+}
+
+#testimonials .testimonial-card[aria-hidden="true"] {
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+@media (max-width: 768px) {
+  #testimonials .testimonials-heading {
+    margin-bottom: 22px;
+  }
+
+  #testimonials .testimonial-stage {
+    height: 470px;
+  }
+
+  #testimonials .testimonial-card {
+    width: min(340px, 78%);
+    min-height: 410px;
+  }
+
+  #testimonials .testimonial-card.is-prev {
+    transform: translate(-72%, -50%) rotate(-6deg) scale(.82);
+  }
+
+  #testimonials .testimonial-card.is-next {
+    transform: translate(-28%, -50%) rotate(6deg) scale(.82);
+  }
+}
+
+@media (max-width: 480px) {
+  #testimonials .testimonial-stage {
+    height: 445px;
+  }
+
+  #testimonials .testimonial-card {
+    width: 84%;
+    min-height: 400px;
+  }
+}
+
