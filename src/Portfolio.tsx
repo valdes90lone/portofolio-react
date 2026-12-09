@@ -1,12 +1,21 @@
 import parse from "html-react-parser";
+import type { HTMLReactParserOptions } from "html-react-parser";
+import type { DOMNode, Element } from "html-react-parser";
 import rawMarkup from "./content/portfolio.html?raw";
+import { Testimonials } from "./components/sections";
 
-// Normalise les fins de ligne avant l'analyse du HTML.
 const markup = rawMarkup.replace(/\r\n?/g, "\n");
 
-// On conserve les éléments HTML d'origine (header, sections, footer).
-// Les remplacer par des fragments React supprimait leurs classes et leurs IDs,
-// ce qui empêchait les scripts et animations de retrouver ces éléments.
+const options: HTMLReactParserOptions = {
+  replace(node: DOMNode) {
+    if (node.type !== "tag") return;
+    const element = node as Element;
+    if (element.name === "section" && element.attribs.id === "testimonials") {
+      return <Testimonials />;
+    }
+  },
+};
+
 export default function Portfolio() {
-  return <>{parse(markup)}</>;
+  return <>{parse(markup, options)}</>;
 }
