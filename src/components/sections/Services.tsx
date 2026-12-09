@@ -8,7 +8,7 @@ export default function Services() {
           <div className="services-points">{servicesData.benefits.map((benefit,index)=><span key={benefit}><i className={["fa-solid fa-wand-magic-sparkles","fa-solid fa-mobile-screen-button","fa-solid fa-gauge-high"][index]} />{benefit}</span>)}</div>
           <div className="services-tools"><i className="fa-brands fa-figma" /><i className="fa-brands fa-html5" /><i className="fa-brands fa-js" /><i className="fa-brands fa-react" /></div>
         </div>
-        <div className="services-board"><div className="services-board__grid">{servicesData.services.map((service)=><article key={service.id} className={`service-tile ${service.featured ? "service-tile--featured" : ""}`}><i className={`fa-solid ${service.icon}`} /><span>{service.number}</span><h3>{service.title}</h3><p>{service.description}</p><a href="#contact">En savoir plus <i className="fa-solid fa-arrow-right" /></a></article>)}</div></div>
+        <div className="services-board"><div className="services-board__grid">{servicesData.services.map((service)=><article key={service.id} className={`service-tile ${"featured" in service && service.featured ? "service-tile--featured" : ""}`}><i className={`fa-solid ${service.icon}`} /><span>{service.number}</span><h3>{service.title}</h3><p>{service.description}</p><a href="#contact">En savoir plus <i className="fa-solid fa-arrow-right" /></a></article>)}</div></div>
       </div>
     </div>
   </section>;
