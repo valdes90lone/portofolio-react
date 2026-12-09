@@ -5,4 +5,4 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 import "./styles/index.css";
 import App from "./App";
-createRoot(document.getElementById("root")!).render(<React.StrictMode><App /></React.StrictMode>);
+createRoot(document.getElementById("root")!).render(<App />);
