@@ -1,9 +1,12 @@
-import { useState } from "react";
+
+import { useEffect, useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, EffectCreative, A11y } from "swiper/modules";
+import { EffectCreative, A11y } from "swiper/modules";
 import type { Swiper as SwiperInstance } from "swiper";
+
 import "swiper/css";
 import "swiper/css/effect-creative";
+
 import { testimonialsData } from "../../data/data";
 
 export default function Testimonials() {
@@ -14,24 +17,51 @@ export default function Testimonials() {
     typeof window !== "undefined" &&
     window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+  // Défilement automatique circulaire
+  useEffect(() => {
+    if (!swiper || reducedMotion || testimonialsData.length <= 1) return;
+
+    const interval = setInterval(() => {
+      if (swiper.destroyed) return;
+
+      if (swiper.realIndex === testimonialsData.length - 1) {
+        swiper.slideTo(0);
+      } else {
+        swiper.slideNext();
+      }
+    }, 5500);
+
+    return () => clearInterval(interval);
+  }, [swiper, reducedMotion]);
+
   return (
     <section className="testimonials-section" id="testimonials">
       <div className="testimonials-container">
         <div className="testimonials-heading">
-          <span className="testimonials-eyebrow"><span />TÉMOIGNAGES</span>
-          <h2>Ce que mes clients <span>disent de moi.</span></h2>
-          <p>Chaque collaboration est une occasion de transformer une idée en une expérience web réussie.</p>
+          <span className="testimonials-eyebrow">
+            <span />
+            TÉMOIGNAGES
+          </span>
+
+          <h2>
+            Ce que mes clients <span>disent de moi.</span>
+          </h2>
+
+          <p>
+            Chaque collaboration est une occasion de transformer une idée en une
+            expérience web réussie.
+          </p>
         </div>
 
         <Swiper
           className="testimonial-stage"
-          modules={[Autoplay, EffectCreative, A11y]}
+          modules={[EffectCreative, A11y]}
           onSwiper={setSwiper}
           onSlideChange={(instance) => setActiveIndex(instance.realIndex)}
           effect="creative"
           centeredSlides
           slidesPerView="auto"
-          loop={testimonialsData.length > 2}
+          loop={false}
           grabCursor
           watchSlidesProgress
           creativeEffect={{
@@ -50,11 +80,6 @@ export default function Testimonials() {
               opacity: 0.62,
             },
           }}
-          autoplay={reducedMotion ? false : {
-            delay: 5500,
-            disableOnInteraction: false,
-            pauseOnMouseEnter: true,
-          }}
           speed={600}
           a11y={{
             prevSlideMessage: "Témoignage précédent",
@@ -66,25 +91,33 @@ export default function Testimonials() {
               <article className="testimonial-card">
                 <div className="testimonial-card__top">
                   <span className="testimonial-quote-icon">“</span>
+
                   <span className="testimonial-number">
-                    {String(index + 1).padStart(2, "0")} / {String(testimonialsData.length).padStart(2, "0")}
+                    {String(index + 1).padStart(2, "0")} /{" "}
+                    {String(testimonialsData.length).padStart(2, "0")}
                   </span>
                 </div>
+
                 <img
                   className="testimonial-avatar"
                   src={item.image}
                   alt={item.imageAlt}
                   draggable={false}
                 />
+
                 <div className="testimonial-card__content">
                   <p className="testimonial-quote">{item.quote}</p>
+
                   <div className="testimonial-card__author">
                     <h3>{item.author}</h3>
                     <span>{item.role}</span>
                   </div>
                 </div>
+
                 <div className="testimonial-card__bottom">
-                  <div className="testimonial-stars" aria-label="5 étoiles">★★★★★</div>
+                  <div className="testimonial-stars" aria-label="5 étoiles">
+                    ★★★★★
+                  </div>
                   <span>COLLABORATION</span>
                 </div>
               </article>
@@ -97,26 +130,50 @@ export default function Testimonials() {
             className="testimonial-arrow"
             type="button"
             aria-label="Témoignage précédent"
-            onClick={() => swiper?.slidePrev()}
-          >←</button>
+            onClick={() => {
+              if (!swiper) return;
+
+              if (swiper.realIndex === 0) {
+                swiper.slideTo(testimonialsData.length - 1);
+              } else {
+                swiper.slidePrev();
+              }
+            }}
+          >
+            ←
+          </button>
+
           <div className="testimonial-dots" aria-label="Choisir un témoignage">
             {testimonialsData.map((item, index) => (
               <button
                 key={item.author + index}
-                className={`testimonial-dot ${index === activeIndex ? "is-active" : ""}`}
+                className={`testimonial-dot ${
+                  index === activeIndex ? "is-active" : ""
+                }`}
                 type="button"
                 aria-label={`Afficher le témoignage ${index + 1}`}
                 aria-current={index === activeIndex ? "true" : undefined}
-                onClick={() => swiper?.slideToLoop(index)}
+                onClick={() => swiper?.slideTo(index)}
               />
             ))}
           </div>
+
           <button
             className="testimonial-arrow"
             type="button"
             aria-label="Témoignage suivant"
-            onClick={() => swiper?.slideNext()}
-          >→</button>
+            onClick={() => {
+              if (!swiper) return;
+
+              if (swiper.realIndex === testimonialsData.length - 1) {
+                swiper.slideTo(0);
+              } else {
+                swiper.slideNext();
+              }
+            }}
+          >
+            →
+          </button>
         </div>
       </div>
     </section>
