@@ -1,0 +1,1402 @@
+
+    <main>
+      <header class="site-header">
+        <div class="site-header__inner">
+          <!-- IDENTITÉ -->
+          <a
+            href="#hero"
+            class="site-brand"
+            aria-label="Julio ZOUNGLA - Accueil"
+          >
+            <span class="site-brand__mark">JZ</span>
+            <span class="site-brand__name">Julio <span>ZOUNGLA</span></span>
+          </a>
+
+          <!-- NAVIGATION DESKTOP -->
+          <nav class="desktop-nav" aria-label="Navigation principale">
+  <a href="#hero" class="desktop-nav__link is-active" aria-label="Accueil" title="Accueil"><i class="fa-solid fa-house" aria-hidden="true"></i></a>
+  <a href="#about" class="desktop-nav__link" aria-label="Expertise" title="Mon expertise"><i class="fa-solid fa-user-astronaut" aria-hidden="true"></i></a>
+  <a href="#services" class="desktop-nav__link" aria-label="Services" title="Services"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></a>
+  <a href="#pricing" class="desktop-nav__link" aria-label="Tarifs" title="Offres et tarifs"><i class="fa-solid fa-tags" aria-hidden="true"></i></a>
+  <a href="#process" class="desktop-nav__link" aria-label="Processus" title="Processus"><i class="fa-solid fa-route" aria-hidden="true"></i></a>
+  <a href="#projects" class="desktop-nav__link" aria-label="Projets" title="Projets"><i class="fa-solid fa-folder-open" aria-hidden="true"></i></a>
+  <a href="#testimonials" class="desktop-nav__link" aria-label="Avis" title="Témoignages"><i class="fa-solid fa-comment-dots" aria-hidden="true"></i></a>
+</nav>
+
+          <!-- CTA DESKTOP -->
+          <a href="#contact" class="site-header__cta">
+            <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+            Parlons de votre projet <span>↗</span>
+          </a>
+
+          <!-- BOUTON MOBILE -->
+          <button
+            class="mobile-menu-toggle"
+            id="nav-toggle"
+            type="button"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+            aria-controls="mobile-sidebar"
+          >
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <!-- FOND ASSOMBRI -->
+      <button
+        class="sidebar-overlay"
+        id="nav-overlay"
+        type="button"
+        aria-label="Fermer le menu"
+        tabindex="-1"
+      ></button>
+
+      <!-- SIDEBAR MOBILE -->
+      <aside
+        class="mobile-sidebar"
+        id="mobile-sidebar"
+        aria-label="Menu de navigation"
+        aria-hidden="true"
+      >
+        <div class="mobile-sidebar__header">
+          <span class="site-brand__mark">JZ</span>
+
+          <button
+            class="mobile-sidebar__close"
+            id="nav-close"
+            type="button"
+            aria-label="Fermer le menu"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path d="m18 6-12 12M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="mobile-sidebar__content">
+          <span class="mobile-sidebar__eyebrow">NAVIGATION</span>
+
+          <nav class="mobile-sidebar__nav" aria-label="Navigation mobile">
+  <a href="#hero" class="mobile-nav-link is-active"><i class="fa-solid fa-house"></i> Accueil</a>
+  <a href="#about" class="mobile-nav-link"><i class="fa-solid fa-user-astronaut"></i> Mon expertise</a>
+  <a href="#services" class="mobile-nav-link"><i class="fa-solid fa-layer-group"></i> Services</a>
+  <a href="#pricing" class="mobile-nav-link"><i class="fa-solid fa-tags"></i> Tarifs</a>
+  <a href="#process" class="mobile-nav-link"><i class="fa-solid fa-route"></i> Processus</a>
+  <a href="#projects" class="mobile-nav-link"><i class="fa-solid fa-folder-open"></i> Projets</a>
+  <a href="#testimonials" class="mobile-nav-link"><i class="fa-solid fa-comment-dots"></i> Témoignages</a>
+  <a href="#contact" class="mobile-nav-link"><i class="fa-regular fa-envelope"></i> Contact</a>
+</nav>
+        </div>
+
+        <div class="mobile-sidebar__footer">
+          <p>UN PROJET EN TÊTE ?</p>
+          <a href="#contact" class="site-header__cta">
+            <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
+            Parlons de votre projet <span>↗</span>
+          </a>
+          <span class="mobile-sidebar__signature"
+            >JULIO ZOUNGLA · DÉVELOPPEUR WEB</span
+          >
+        </div>
+      </aside>
+
+      <!-- SECTION 1 : HERO -->
+
+      <section class="page-section hero" id="hero" aria-label="Présentation">
+        <!-- HEADER / NAVBAR -->
+
+        <!-- FIN HEADER / NAVBAR -->
+
+        <img
+          class="fixed -z-2 top-0 -right-20 h-full object-cover hero__portrait"
+          src="/assets/herome.png"
+          alt="Portrait de Julio avec son ordinateur"
+          fetchpriority="high"
+        />
+
+        <div class="hero__intro">
+          <div
+            class="hero__identity hero-animate"
+            aria-label="Identité professionnelle"
+          >
+            <span class="badge badge-outline hero__badge hero__badge--name"
+              >JULIO ZOUNGLA</span
+            >
+            <span class="badge hero__badge hero__badge--role"
+              >DÉVELOPPEUR WEB</span
+            >
+            <span class="hero__availability">
+              <span class="status status-success"></span>
+              <span>Disponible pour échanger</span>
+            </span>
+          </div>
+
+          <h1 class="hero__title">
+            Je crée des sites web
+            <span class="hero__title-accent">qui font avancer</span>
+            votre activité.
+          </h1>
+
+          <p class="hero__description hero-animate">
+            Je suis Julio ZOUNGLA, développeur web. J'accompagne les entrepreneurs
+            et les marques dans la création de sites modernes, utiles et adaptés
+            à leurs objectifs.
+          </p>
+
+          <div class="hero__actions hero-animate">
+            <a href="#contact" class="btn hero__button hero__button--primary">
+              Parlons de votre projet
+              <svg viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                <path
+                  d="M3.5 10.5 10.5 3.5M10.5 3.5H4.5M10.5 3.5V9.5"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </a>
+            <a
+              href="#projects"
+              class="btn hero__button hero__button--secondary"
+            >
+              Voir mes réalisations
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2 : ABOUT -->
+      <section class="page-section about expertise-section" id="about" aria-label="Mon expertise en quelques mots">
+  <div class="expertise-shell">
+    <div class="expertise-copy">
+      <p class="section-kicker"><span></span> QUI JE SUIS / CE QUE JE FAIS</p>
+      <h2 class="expertise-title">MON EXPERTISE<br><span>EN QUELQUES MOTS.</span></h2>
+      <p class="expertise-lead">Je suis Julio, développeur web passionné par la création de solutions numériques claires, performantes et accessibles.</p>
+      <p class="expertise-description">De la première idée à la mise en ligne, je transforme vos besoins en expériences web cohérentes : un design soigné, une navigation simple et une base technique pensée pour évoluer.</p>
+      <div class="expertise-facts">
+        <div><strong>01</strong><span>Comprendre votre besoin</span></div>
+        <div><strong>02</strong><span>Concevoir une expérience claire</span></div>
+        <div><strong>03</strong><span>Développer et améliorer</span></div>
+      </div>
+    </div>
+    <div class="expertise-panel">
+      <div class="expertise-panel__heading"><span>MON UNIVERS TECHNIQUE</span><i class="fa-solid fa-code"></i></div>
+      <div class="expertise-tech-grid">
+        <article class="expertise-tech"><i class="fa-brands fa-html5"></i><div><h3>HTML & CSS</h3><p>Structures propres, interfaces et responsive design.</p></div></article>
+        <article class="expertise-tech"><i class="fa-brands fa-js"></i><div><h3>JavaScript</h3><p>Interactions, logique et dynamisme côté client.</p></div></article>
+        <article class="expertise-tech"><i class="fa-solid fa-wind"></i><div><h3>Tailwind CSS</h3><p>Mise en page rapide et cohérence visuelle.</p></div></article>
+        <article class="expertise-tech"><i class="fa-brands fa-react"></i><div><h3>React</h3><p>Composants, hooks et interfaces réutilisables.</p></div></article>
+        <article class="expertise-tech"><i class="fa-solid fa-bolt"></i><div><h3>GSAP & Vite</h3><p>Animations maîtrisées et environnement moderne.</p></div></article>
+        <article class="expertise-tech"><i class="fa-brands fa-git-alt"></i><div><h3>Git & GitHub</h3><p>Suivi du code et collaboration sur les projets.</p></div></article>
+      </div>
+      <div class="expertise-services"><span>MES DOMAINES D'INTERVENTION</span><div><b>Sites vitrines</b><b>Landing pages</b><b>Refonte web</b><b>Interfaces web</b></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="services-section" id="services" aria-label="Mes services">
+  <div class="services-layout">
+    <div class="services-heading">
+      <p class="section-kicker"><span></span> CE QUE JE PEUX FAIRE POUR VOUS</p>
+      <h2 class="services-title">MES <span>SERVICES.</span></h2>
+    </div>
+    <div class="services-content">
+      <div class="services-side">
+        <p class="services-side__text">Je crée des sites web qui valorisent votre activité, inspirent confiance et transforment vos visiteurs en contacts. De la landing page à la refonte complète, chaque solution est conçue pour servir vos objectifs.</p>
+        <div class="services-points">
+          <span><i class="fa-solid fa-wand-magic-sparkles"></i> Design clair & moderne</span>
+          <span><i class="fa-solid fa-mobile-screen-button"></i> Adapté à tous les écrans</span>
+          <span><i class="fa-solid fa-gauge-high"></i> Rapide et bien structuré</span>
+        </div>
+        <div class="services-tools"><i class="fa-brands fa-figma"></i><i class="fa-brands fa-html5"></i><i class="fa-brands fa-js"></i><i class="fa-brands fa-react"></i></div>
+      </div>
+      <div class="services-board">
+        <div class="services-board__grid">
+        <article class="service-tile service-tile--featured"><i class="fa-solid fa-window-maximize"></i><span>01 / CRÉATION</span><h3>Sites vitrines</h3><p>Présentez votre entreprise avec un site professionnel, clair et responsive.</p><a href="#contact">En savoir plus <i class="fa-solid fa-arrow-right"></i></a></article>
+        <article class="service-tile"><i class="fa-solid fa-bullseye"></i><span>02 / CONVERSION</span><h3>Landing pages</h3><p>Une page ciblée pour mettre en avant une offre et encourager l'action.</p><a href="#contact">En savoir plus <i class="fa-solid fa-arrow-right"></i></a></article>
+        <article class="service-tile"><i class="fa-solid fa-arrows-rotate"></i><span>03 / MODERNISATION</span><h3>Refonte web</h3><p>Améliorez l'apparence, la lisibilité et l'expérience de votre site existant.</p><a href="#contact">En savoir plus <i class="fa-solid fa-arrow-right"></i></a></article>
+        <article class="service-tile"><i class="fa-solid fa-laptop-code"></i><span>04 / INTERFACES</span><h3>Interfaces web</h3><p>Des interfaces interactives et des fonctionnalités adaptées à vos besoins.</p><a href="#contact">En savoir plus <i class="fa-solid fa-arrow-right"></i></a></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section
+        class="page-section pricing-section"
+        id="pricing"
+        aria-label="Mes offres et tarifs"
+      >
+        <div class="pricing-header">
+          <p class="pricing-eyebrow">
+            INVESTISSEZ DANS VOTRE PRÉSENCE EN LIGNE
+          </p>
+
+          <h2 class="pricing-title">MES OFFRES <span>& TARIFS.</span></h2>
+
+          <p class="pricing-description">
+            Des solutions adaptées à vos besoins pour donner vie à vos projets
+            numériques.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- OFFRE 01 : LANDING PAGE -->
+          <article class="pricing-card pricing-card--basic">
+            <div class="pricing-card__top">
+              <span class="pricing-number">01 / OFFRE</span>
+              <h3 class="pricing-name">Landing Page</h3>
+              <p class="pricing-summary">
+                Une page conçue pour présenter votre offre et inciter vos
+                visiteurs à passer à l'action.
+              </p>
+            </div>
+
+            <div class="pricing-price">
+              <span class="pricing-amount">150 000</span>
+              <span class="pricing-currency">FCFA</span>
+            </div>
+
+            <p class="pricing-price-note">À partir de</p>
+
+            <div class="pricing-divider"></div>
+
+            <p class="pricing-features-title">CE QUI EST INCLUS</p>
+
+            <ul class="pricing-features">
+              <li>Design moderne et responsive</li>
+              <li>Présentation de votre offre</li>
+              <li>Sections orientées conversion</li>
+              <li>Boutons d'action et contact</li>
+              <li>Optimisation SEO de base</li>
+            </ul>
+
+            <a href="#contact" class="pricing-button">
+              Engager une discussion
+              <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <!-- OFFRE 02 : SITE VITRINE -->
+          <article class="pricing-card pricing-card--featured">
+            <div class="pricing-popular">LE PLUS DEMANDÉ</div>
+
+            <div class="pricing-card__top">
+              <span class="pricing-number">02 / OFFRE</span>
+              <h3 class="pricing-name">Site vitrine</h3>
+              <p class="pricing-summary">
+                Un site professionnel pour présenter votre activité, valoriser
+                votre image et développer votre présence en ligne.
+              </p>
+            </div>
+
+            <div class="pricing-price">
+              <span class="pricing-amount">250 000</span>
+              <span class="pricing-currency">FCFA</span>
+            </div>
+
+            <p class="pricing-price-note">À partir de</p>
+
+            <div class="pricing-divider"></div>
+
+            <p class="pricing-features-title">CE QUI EST INCLUS</p>
+
+            <ul class="pricing-features">
+              <li>Design personnalisé et responsive</li>
+              <li>Présentation de votre entreprise</li>
+              <li>Plusieurs pages selon vos besoins</li>
+              <li>Formulaire de contact</li>
+              <li>Optimisation SEO de base</li>
+              <li>Intégration des réseaux sociaux</li>
+            </ul>
+
+            <a href="#contact" class="pricing-button pricing-button--featured">
+              Engager une discussion
+              <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+
+          <!-- OFFRE 03 : APPLICATION WEB -->
+          <article class="pricing-card pricing-card--custom">
+            <div class="pricing-card__top">
+              <span class="pricing-number">03 / OFFRE</span>
+              <h3 class="pricing-name">Application web</h3>
+              <p class="pricing-summary">
+                Une solution interactive et personnalisée pour répondre à des
+                besoins spécifiques.
+              </p>
+            </div>
+
+            <div class="pricing-price pricing-price--quote">
+              <span class="pricing-amount">Sur devis</span>
+            </div>
+
+            <p class="pricing-price-note">Selon la complexité du projet</p>
+
+            <div class="pricing-divider"></div>
+
+            <p class="pricing-features-title">SELON VOTRE PROJET</p>
+
+            <ul class="pricing-features">
+              <li>Interface interactive</li>
+              <li>Fonctionnalités personnalisées</li>
+              <li>Formulaires et gestion des données</li>
+              <li>Tableaux de bord</li>
+              <li>Développement évolutif</li>
+            </ul>
+
+            <a href="#contact" class="pricing-button">
+              Engager une discussion
+              <span aria-hidden="true">↗</span>
+            </a>
+          </article>
+        </div>
+
+        <p class="pricing-note mt-10">
+          Chaque projet est unique. Les tarifs définitifs sont établis après
+          discussion de vos besoins.
+        </p>
+      </section>
+
+      <!-- SECTION : WORK PROCESS -->
+      <section class="process-section" id="process" aria-label="Mon processus de travail">
+  <div class="process-panel">
+    <header class="process-heading">
+      <p class="section-kicker"><span></span> 04 / PROCESSUS</p>
+      <h2>Comment nous allons<br><span>travailler ensemble.</span></h2>
+      <p>Une méthode simple et transparente pour faire avancer votre projet, étape après étape.</p>
+    </header>
+    <div class="process-timeline">
+      <article class="process-row process-row--left"><div class="process-step-icon"><i class="fa-regular fa-comments"></i></div><span class="process-step-number">01</span><div class="process-step-copy"><span>ÉCOUTER & COMPRENDRE</span><h3>Échange & cadrage</h3><p>Nous faisons le point sur votre activité, vos objectifs, votre public et les fonctionnalités attendues.</p></div></article>
+      <article class="process-row process-row--right"><div class="process-step-icon"><i class="fa-solid fa-pen-ruler"></i></div><span class="process-step-number">02</span><div class="process-step-copy"><span>IMAGINER LA SOLUTION</span><h3>Conception</h3><p>Je définis la structure des pages, l'organisation des contenus et la direction visuelle.</p></div></article>
+      <article class="process-row process-row--left"><div class="process-step-icon"><i class="fa-solid fa-code"></i></div><span class="process-step-number">03</span><div class="process-step-copy"><span>DONNER VIE AU PROJET</span><h3>Développement</h3><p>Je construis les interfaces, intègre les contenus et rends le site fluide sur mobile comme sur ordinateur.</p></div></article>
+      <article class="process-row process-row--right"><div class="process-step-icon"><i class="fa-solid fa-rocket"></i></div><span class="process-step-number">04</span><div class="process-step-copy"><span>FINALISER & LANCER</span><h3>Tests & livraison</h3><p>Nous vérifions les détails, corrigeons les derniers points et préparons la mise en ligne.</p></div></article>
+    </div>
+    <a href="#contact" class="process-cta">Parlons de votre projet <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+  </div>
+</section>
+
+<!-- ========================================
+     SECTION : PROJETS RÉCENTS
+======================================== -->
+
+      <section class="projects-section" id="projects" aria-label="Mes projets récents">
+  <div class="projects-container">
+    <header class="projects-header">
+      <div class="projects-heading"><p class="section-kicker"><span></span> 05 / CASE STUDIES</p><h2 class="projects-title">DES PROJETS.<br><span>DES SOLUTIONS.</span></h2></div>
+      <p class="projects-intro">Trois projets qui illustrent ma manière de transformer des besoins concrets en expériences web soignées et fonctionnelles.</p>
+    </header>
+    <div class="project-carousel" aria-roledescription="carrousel" aria-label="Sélection de trois projets">
+      <article class="project-slide is-active" data-project-slide="0" aria-hidden="false">
+        <a class="project-slide__visual" href="https://antipasoke.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Voir le portfolio Antipas OKE"><img src="/assets/projects/antipas-preview.png" alt="Aperçu du portfolio professionnel Antipas OKE" loading="lazy"><span class="project-visual-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+        <div class="project-slide__content"><div class="project-meta"><span class="project-category">01 / SITE VITRINE</span><span class="project-index">01 — 03</span></div><h3>Portfolio professionnel<br><span>Antipas OKE</span></h3><p>Un portfolio élégant pour un rédacteur publicitaire indépendant : présenter ses services, mettre en valeur ses réalisations et simplifier la prise de contact.</p><div class="project-technologies"><span>React</span><span>Tailwind CSS</span><span>Responsive</span></div><div class="project-slide__actions"><a class="project-live-link" href="https://antipasoke.vercel.app/" target="_blank" rel="noopener noreferrer">Voir le projet <i class="fa-solid fa-arrow-up-right-from-square"></i></a><a class="project-github-link" href="https://github.com/valdes90lone/portofolio-antipas" target="_blank" rel="noopener noreferrer" aria-label="Voir le dépôt GitHub du portfolio Antipas"><i class="fa-brands fa-github"></i></a></div></div>
+      </article>
+      <article class="project-slide" data-project-slide="1" aria-hidden="true">
+        <a class="project-slide__visual" href="https://sitebarbershop.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Voir le site Barbershop"><img src="/assets/projects/barbershop-preview.png" alt="Aperçu du site web Barbershop" loading="lazy"><span class="project-visual-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+        <div class="project-slide__content"><div class="project-meta"><span class="project-category">02 / SITE WEB</span><span class="project-index">02 — 03</span></div><h3>Barbershop<br><span>Expérience salon</span></h3><p>Une interface immersive pour un salon de coiffure, avec une attention portée à la présentation des services, au responsive design et aux animations.</p><div class="project-technologies"><span>HTML</span><span>Tailwind CSS</span><span>JavaScript</span><span>GSAP</span></div><div class="project-slide__actions"><a class="project-live-link" href="https://sitebarbershop.vercel.app/" target="_blank" rel="noopener noreferrer">Voir le projet <i class="fa-solid fa-arrow-up-right-from-square"></i></a><a class="project-github-link" href="https://github.com/valdes90lone/babershop-tailwind" target="_blank" rel="noopener noreferrer" aria-label="Voir le dépôt GitHub du projet Barbershop"><i class="fa-brands fa-github"></i></a></div></div>
+      </article>
+      <article class="project-slide" data-project-slide="2" aria-hidden="true">
+        <a class="project-slide__visual" href="https://barlerefuge.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Voir le site Le Refuge"><img src="/assets/projects/refuge-preview.png" alt="Aperçu du site Le Refuge" loading="lazy"><span class="project-visual-arrow"><i class="fa-solid fa-arrow-up-right-from-square"></i></span></a>
+        <div class="project-slide__content"><div class="project-meta"><span class="project-category">03 / SITE VITRINE</span><span class="project-index">03 — 03</span></div><h3>Le Refuge<br><span>Hospitalité & découverte</span></h3><p>Un site vitrine qui met en scène l'ambiance du lieu, ses espaces, ses spécialités et les informations utiles pour préparer une visite.</p><div class="project-technologies"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-slide__actions"><a class="project-live-link" href="https://barlerefuge.vercel.app/" target="_blank" rel="noopener noreferrer">Voir le projet <i class="fa-solid fa-arrow-up-right-from-square"></i></a><a class="project-github-link" href="https://github.com/valdes90lone/le-refuge-display" target="_blank" rel="noopener noreferrer" aria-label="Voir le dépôt GitHub du projet Le Refuge"><i class="fa-brands fa-github"></i></a></div></div>
+      </article>
+      <div class="project-carousel-controls"><button type="button" class="project-arrow" id="project-prev" aria-label="Projet précédent"><i class="fa-solid fa-arrow-left"></i></button><div class="project-dots" aria-label="Choisir un projet"><button type="button" class="project-dot is-active" data-project-dot="0" aria-label="Afficher le projet 1" aria-current="true"></button><button type="button" class="project-dot" data-project-dot="1" aria-label="Afficher le projet 2"></button><button type="button" class="project-dot" data-project-dot="2" aria-label="Afficher le projet 3"></button></div><button type="button" class="project-arrow" id="project-next" aria-label="Projet suivant"><i class="fa-solid fa-arrow-right"></i></button></div>
+    </div>
+    <div class="projects-bottom"><p>Un besoin similaire ? Construisons une solution adaptée à votre activité.</p><a href="#contact" class="projects-contact-link">Discutons de votre projet <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+  </div>
+</section>
+
+<section class="testimonials-section" id="testimonials">
+        <div class="testimonials-container">
+          <!-- SECTION INTRO -->
+          <div class="testimonials-heading">
+            <span class="testimonials-eyebrow">
+              <span></span> TÉMOIGNAGES
+            </span>
+
+            <h2>
+              Ce que mes clients
+              <span>disent de moi.</span>
+            </h2>
+
+            <p>
+              Chaque collaboration est une occasion de transformer une idée en
+              une expérience web réussie.
+            </p>
+          </div>
+
+          <!-- CAROUSEL -->
+          <div class="testimonial-stage" id="testimonial-stage">
+            <!-- CARTE 1 -->
+            <article class="testimonial-card is-active">
+              <div class="testimonial-card__top">
+                <span class="testimonial-quote-icon">“</span>
+                <span class="testimonial-number">01 / 03</span>
+              </div>
+
+              <img
+                class="testimonial-avatar"
+                src="https://img.magnific.com/free-photo/confident-leadership-asian-mature-businessman-hand-wear-formal-suit-hand-touch-body-part-head-thinking-posture-while-smart-smiling-look-camera-portrait-studio-shot-white-background_609648-2012.jpg"
+                alt="Portrait du premier client"
+              />
+
+              <div class="testimonial-card__content">
+                <p class="testimonial-quote">
+                  Julio a su comprendre mes besoins et créer un site
+                  professionnel qui correspond parfaitement à mon activité. Une
+                  collaboration sérieuse et agréable.
+                </p>
+
+                <div class="testimonial-card__author">
+                  <h3>Antipas OKE</h3>
+                  <span>Rédacteur publicitaire</span>
+                </div>
+              </div>
+
+              <div class="testimonial-card__bottom">
+                <div class="testimonial-stars">★★★★★</div>
+                <span>COLLABORATION</span>
+              </div>
+            </article>
+
+            <!-- CARTE 2 -->
+            <article class="testimonial-card">
+              <div class="testimonial-card__top">
+                <span class="testimonial-quote-icon">“</span>
+                <span class="testimonial-number">02 / 03</span>
+              </div>
+
+              <img
+                class="testimonial-avatar"
+                src="https://img.magnific.com/free-photo/portrait-smiling-young-businesswoman-holding-eyeglasses-hand-with-laptop-desk_23-2148087220.jpg"
+                alt="Portrait du deuxième client"
+              />
+
+              <div class="testimonial-card__content">
+                <p class="testimonial-quote">
+                  Un travail soigné, une bonne communication et une vraie
+                  attention portée aux détails. Le résultat final a dépassé mes
+                  attentes.
+                </p>
+
+                <div class="testimonial-card__author">
+                  <h3>Client Exemple</h3>
+                  <span>Entrepreneur</span>
+                </div>
+              </div>
+
+              <div class="testimonial-card__bottom">
+                <div class="testimonial-stars">★★★★★</div>
+                <span>COLLABORATION</span>
+              </div>
+            </article>
+
+            <!-- CARTE 3 -->
+            <article class="testimonial-card">
+              <div class="testimonial-card__top">
+                <span class="testimonial-quote-icon">“</span>
+                <span class="testimonial-number">03 / 03</span>
+              </div>
+
+              <img
+                class="testimonial-avatar"
+                src="https://img.magnific.com/free-photo/portrait-corporate-woman-working-with-laptop-smiling-looking-assertive-white-background_1258-123334.jpg"
+                alt="Portrait du troisième client"
+              />
+
+              <div class="testimonial-card__content">
+                <p class="testimonial-quote">
+                  J'ai particulièrement apprécié sa capacité à proposer des
+                  solutions et à rendre le projet simple à suivre, de la
+                  conception à la livraison.
+                </p>
+
+                <div class="testimonial-card__author">
+                  <h3>Client Exemple</h3>
+                  <span>Responsable de projet</span>
+                </div>
+              </div>
+
+              <div class="testimonial-card__bottom">
+                <div class="testimonial-stars">★★★★★</div>
+                <span>COLLABORATION</span>
+              </div>
+            </article>
+          </div>
+
+          <!-- CONTROLES -->
+          <div class="testimonial-controls">
+            <button
+              class="testimonial-arrow"
+              id="testimonial-prev"
+              aria-label="Témoignage précédent"
+              type="button"
+            >
+              ←
+            </button>
+
+            <div class="testimonial-dots" id="testimonial-dots">
+              <button
+                class="testimonial-dot is-active"
+                aria-label="Afficher le témoignage 1"
+              ></button>
+              <button
+                class="testimonial-dot"
+                aria-label="Afficher le témoignage 2"
+              ></button>
+              <button
+                class="testimonial-dot"
+                aria-label="Afficher le témoignage 3"
+              ></button>
+            </div>
+
+            <button
+              class="testimonial-arrow"
+              id="testimonial-next"
+              aria-label="Témoignage suivant"
+              type="button"
+            >
+              →
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="faq"
+        class="relative overflow-hidden bg-[#101729] px-5 py-24 sm:px-8 lg:px-12 lg:py-32"
+      >
+        <div class="mx-auto max-w-5xl">
+          <!-- EN-TÊTE -->
+          <div class="mx-auto mb-16 max-w-2xl text-center">
+            <span
+              class="mb-5 inline-flex items-center gap-2 text-xs font-bold tracking-[0.2em] text-[#d5ff32]"
+            >
+              <span
+                class="h-2 w-2 rounded-full bg-[#d5ff32] shadow-[0_0_12px_#d5ff32]"
+              ></span>
+              FAQ
+            </span>
+
+            <h2
+              class="text-4xl font-bold tracking-tight text-white sm:text-5xl"
+            >
+              Questions <span class="text-[#d5ff32]">fréquentes</span>
+            </h2>
+
+            <p class="mt-5 text-base leading-relaxed text-gray-400 sm:text-lg">
+              Tout ce que vous devez savoir avant de lancer votre projet web
+              avec moi.
+            </p>
+          </div>
+
+          <!-- QUESTIONS -->
+          <div class="space-y-4">
+            <!-- QUESTION 1 -->
+            <details
+              class="group overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] transition-all duration-300 open:border-[#d5ff32]/30 open:bg-white/[0.05]"
+            >
+              <summary
+                class="flex cursor-pointer list-none items-center gap-5 px-5 py-6 sm:px-8"
+              >
+                <span
+                  class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/[0.06] text-[#d5ff32]"
+                >
+                  <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  >
+                    <rect x="3" y="4" width="18" height="16" rx="2" />
+                    <path d="M3 9h18M8 4v5" />
+                  </svg>
+                </span>
+
+                <span
+                  class="flex-1 text-base font-semibold text-gray-100 sm:text-lg"
+                >
+                  Quels types de sites web peux-tu créer ?
+                </span>
+
+                <span
+                  class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/[0.06] text-gray-400 transition duration-300 group-open:rotate-45 group-open:bg-[#d5ff32] group-open:text-[#101729]"
+                >
+                  <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  >
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                </span>
+              </summary>
+
+              <div
+                class="border-t border-white/[0.07] px-5 pb-6 pt-5 sm:px-8 sm:pl-24"
+              >
+                <p class="text-sm leading-7 text-gray-400 sm:text-base">
+                  Je conçois principalement des sites vitrines pour présenter
+                  votre activité, des landing pages pour mettre en valeur vos
+                  offres et des interfaces web adaptées à vos besoins. Chaque
+                  réalisation est pensée pour être moderne, responsive et facile
+                  à utiliser.
+                </p>
+              </div>
+            </details>
+
+            <!-- QUESTION 2 -->
+            <details
+              class="group overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] transition-all duration-300 open:border-[#d5ff32]/30 open:bg-white/[0.05]"
+            >
+              <summary
+                class="flex cursor-pointer list-none items-center gap-5 px-5 py-6 sm:px-8"
+              >
+                <span
+                  class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/[0.06] text-[#d5ff32]"
+                >
+                  <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  >
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 7v5l3 2" />
+                  </svg>
+                </span>
+
+                <span
+                  class="flex-1 text-base font-semibold text-gray-100 sm:text-lg"
+                >
+                  Combien coûte la création d'un site web ?
+                </span>
+
+                <span
+                  class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/[0.06] text-gray-400 transition duration-300 group-open:rotate-45 group-open:bg-[#d5ff32] group-open:text-[#101729]"
+                >
+                  <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  >
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                </span>
+              </summary>
+
+              <div
+                class="border-t border-white/[0.07] px-5 pb-6 pt-5 sm:px-8 sm:pl-24"
+              >
+                <p class="text-sm leading-7 text-gray-400 sm:text-base">
+                  Le tarif dépend de la nature du projet, du nombre de pages,
+                  des fonctionnalités souhaitées et du niveau de
+                  personnalisation. Après avoir discuté de vos besoins, je vous
+                  propose un devis adapté à votre budget et à vos objectifs.
+                </p>
+              </div>
+            </details>
+
+            <!-- QUESTION 3 -->
+            <details
+              class="group overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] transition-all duration-300 open:border-[#d5ff32]/30 open:bg-white/[0.05]"
+            >
+              <summary
+                class="flex cursor-pointer list-none items-center gap-5 px-5 py-6 sm:px-8"
+              >
+                <span
+                  class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/[0.06] text-[#d5ff32]"
+                >
+                  <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  >
+                    <circle cx="12" cy="12" r="9" />
+                    <path d="M12 7v5l3 2" />
+                  </svg>
+                </span>
+
+                <span
+                  class="flex-1 text-base font-semibold text-gray-100 sm:text-lg"
+                >
+                  Combien de temps faut-il pour réaliser un projet ?
+                </span>
+
+                <span
+                  class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/[0.06] text-gray-400 transition duration-300 group-open:rotate-45 group-open:bg-[#d5ff32] group-open:text-[#101729]"
+                >
+                  <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  >
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                </span>
+              </summary>
+
+              <div
+                class="border-t border-white/[0.07] px-5 pb-6 pt-5 sm:px-8 sm:pl-24"
+              >
+                <p class="text-sm leading-7 text-gray-400 sm:text-base">
+                  Le délai varie selon la complexité du projet, le nombre de
+                  pages et les fonctionnalités à intégrer. Un calendrier
+                  prévisionnel est défini ensemble avant le début du
+                  développement.
+                </p>
+              </div>
+            </details>
+
+            <!-- QUESTION 4 -->
+            <details
+              class="group overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] transition-all duration-300 open:border-[#d5ff32]/30 open:bg-white/[0.05]"
+            >
+              <summary
+                class="flex cursor-pointer list-none items-center gap-5 px-5 py-6 sm:px-8"
+              >
+                <span
+                  class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/[0.06] text-[#d5ff32]"
+                >
+                  <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  >
+                    <path
+                      d="M9 18h6M10 22h4M8.5 14.5a7 7 0 1 1 7 0c-.8.6-1.3 1.4-1.5 2.5h-4c-.2-1.1-.7-1.9-1.5-2.5Z"
+                    />
+                  </svg>
+                </span>
+
+                <span
+                  class="flex-1 text-base font-semibold text-gray-100 sm:text-lg"
+                >
+                  Je n'ai pas encore d'idée précise. Peux-tu m'accompagner ?
+                </span>
+
+                <span
+                  class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/[0.06] text-gray-400 transition duration-300 group-open:rotate-45 group-open:bg-[#d5ff32] group-open:text-[#101729]"
+                >
+                  <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  >
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                </span>
+              </summary>
+
+              <div
+                class="border-t border-white/[0.07] px-5 pb-6 pt-5 sm:px-8 sm:pl-24"
+              >
+                <p class="text-sm leading-7 text-gray-400 sm:text-base">
+                  Bien sûr ! Nous pouvons commencer par échanger sur votre
+                  activité, vos objectifs et les personnes que vous souhaitez
+                  toucher. Je vous aiderai à clarifier votre besoin et à définir
+                  une solution adaptée à votre projet.
+                </p>
+              </div>
+            </details>
+
+            <!-- QUESTION 5 -->
+            <details
+              class="group overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] transition-all duration-300 open:border-[#d5ff32]/30 open:bg-white/[0.05]"
+            >
+              <summary
+                class="flex cursor-pointer list-none items-center gap-5 px-5 py-6 sm:px-8"
+              >
+                <span
+                  class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/[0.06] text-[#d5ff32]"
+                >
+                  <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  >
+                    <path d="M12 3v18M5 8h14M5 16h14" />
+                    <circle cx="12" cy="12" r="9" />
+                  </svg>
+                </span>
+
+                <span
+                  class="flex-1 text-base font-semibold text-gray-100 sm:text-lg"
+                >
+                  Mon site sera-t-il adapté aux téléphones et tablettes ?
+                </span>
+
+                <span
+                  class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/[0.06] text-gray-400 transition duration-300 group-open:rotate-45 group-open:bg-[#d5ff32] group-open:text-[#101729]"
+                >
+                  <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  >
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                </span>
+              </summary>
+
+              <div
+                class="border-t border-white/[0.07] px-5 pb-6 pt-5 sm:px-8 sm:pl-24"
+              >
+                <p class="text-sm leading-7 text-gray-400 sm:text-base">
+                  Oui. Les sites que je développe sont conçus pour s'adapter aux
+                  différentes tailles d'écran : smartphones, tablettes et
+                  ordinateurs. L'expérience utilisateur reste au cœur de la
+                  conception.
+                </p>
+              </div>
+            </details>
+
+            <!-- QUESTION 6 -->
+            <details
+              class="group overflow-hidden rounded-2xl border border-white/10 bg-white/[0.03] transition-all duration-300 open:border-[#d5ff32]/30 open:bg-white/[0.05]"
+            >
+              <summary
+                class="flex cursor-pointer list-none items-center gap-5 px-5 py-6 sm:px-8"
+              >
+                <span
+                  class="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-white/[0.06] text-[#d5ff32]"
+                >
+                  <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  >
+                    <path d="M12 3v18M5 8h14M5 16h14" />
+                    <path d="m8 5 4-2 4 2" />
+                  </svg>
+                </span>
+
+                <span
+                  class="flex-1 text-base font-semibold text-gray-100 sm:text-lg"
+                >
+                  Pourrai-je modifier mon site après sa livraison ?
+                </span>
+
+                <span
+                  class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/[0.06] text-gray-400 transition duration-300 group-open:rotate-45 group-open:bg-[#d5ff32] group-open:text-[#101729]"
+                >
+                  <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                  >
+                    <path d="M12 5v14M5 12h14" />
+                  </svg>
+                </span>
+              </summary>
+
+              <div
+                class="border-t border-white/[0.07] px-5 pb-6 pt-5 sm:px-8 sm:pl-24"
+              >
+                <p class="text-sm leading-7 text-gray-400 sm:text-base">
+                  Oui. Les possibilités de modification dépendent de la solution
+                  technique retenue. Nous pouvons également discuter de vos
+                  besoins d'évolution et de maintenance après la mise en ligne.
+                </p>
+              </div>
+            </details>
+          </div>
+
+          <!-- BLOC CONTACT -->
+          <div
+            class="mt-7 flex flex-col gap-6 rounded-3xl border border-white/10 bg-white/[0.035] p-7 sm:flex-row sm:items-center sm:justify-between sm:p-10"
+          >
+            <div>
+              <h3 class="text-xl font-bold text-white sm:text-2xl">
+                Une autre question ?
+              </h3>
+
+              <p
+                class="mt-2 text-sm leading-relaxed text-gray-400 sm:text-base"
+              >
+                Je serais ravi d'échanger avec vous sur votre projet.
+              </p>
+            </div>
+
+            <a
+              href="#contact"
+              class="group inline-flex shrink-0 items-center justify-between gap-5 rounded-full border border-white/15 bg-white/[0.04] py-2 pl-6 pr-2 text-sm font-semibold text-white transition hover:border-[#d5ff32]/50 hover:bg-white/[0.07]"
+            >
+              Poser ma question
+
+              <span
+                class="flex h-11 w-11 items-center justify-center rounded-full bg-[#d5ff32] text-xl text-[#101729] transition group-hover:rotate-45"
+              >
+                +
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        id="contact"
+        class="relative overflow-hidden bg-[#101729] px-5 py-24 sm:px-8 lg:px-12 lg:py-32"
+      >
+        <div
+          class="mx-auto grid max-w-7xl items-center gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20"
+        >
+          <!-- COLONNE GAUCHE -->
+          <div class="text-white">
+            <span
+              class="mb-6 inline-flex items-center gap-2 text-xs font-bold tracking-[0.18em] text-[#d5ff32]"
+            >
+              <span
+                class="h-2 w-2 rounded-full bg-[#d5ff32] shadow-[0_0_12px_#d5ff32]"
+              ></span>
+              PARLONS DE VOTRE PROJET
+            </span>
+
+            <h2
+              class="max-w-xl text-4xl font-bold leading-[1.15] tracking-tight sm:text-5xl xl:text-6xl"
+            >
+              Transformons vos idées en
+              <span class="text-[#d5ff32]">projets web concrets.</span>
+            </h2>
+
+            <p class="mt-7 max-w-lg text-base leading-8 text-gray-300">
+              Vous avez une activité à développer, un site à créer ou une idée à
+              concrétiser ? Parlons de vos objectifs et voyons comment je peux
+              vous accompagner.
+            </p>
+
+            <!-- INFORMATIONS DE CONTACT -->
+            <div class="my-10 space-y-6 border-y border-white/15 py-8">
+              <!-- EMAIL -->
+              <a
+                id="contact-email-link"
+                class="group flex items-center gap-4"
+              >
+                <span
+                  class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/10 text-white transition group-hover:bg-[#d5ff32] group-hover:text-[#101729]"
+                >
+                  <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  >
+                    <rect x="3" y="5" width="18" height="14" rx="2" />
+                    <path d="m3 7 9 6 9-6" />
+                  </svg>
+                </span>
+
+                <span class="flex flex-col gap-1">
+                  <span class="text-sm font-semibold text-white"
+                    >Mon adresse e-mail</span
+                  >
+                  <span
+                    id="contact-email-text"
+                    class="text-sm text-gray-300 transition group-hover:text-[#d5ff32]"
+                  >
+                    Votre adresse e-mail
+                  </span>
+                </span>
+              </a>
+
+              <!-- WHATSAPP -->
+              <a
+                id="contact-whatsapp-link"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="group flex items-center gap-4"
+              >
+                <span
+                  class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-green-500/15 text-green-400 transition group-hover:bg-green-500 group-hover:text-white"
+                >
+                  <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  >
+                    <path
+                      d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 20l1.2-5.4A8.4 8.4 0 1 1 21 11.5Z"
+                    />
+                    <path
+                      d="M9 9a5 5 0 0 0 6 6l1-1.5-2-1-1 1a5 5 0 0 1-2.5-2.5l1-1-1-2Z"
+                    />
+                  </svg>
+                </span>
+
+                <span class="flex flex-col gap-1">
+                  <span class="text-sm font-semibold text-white"
+                    >Contact WhatsApp</span
+                  >
+                  <span
+                    id="contact-phone-text"
+                    class="text-sm text-gray-300 transition group-hover:text-green-400"
+                  >
+                    Discutons directement
+                  </span>
+                </span>
+              </a>
+
+              <!-- DISPONIBILITÉ -->
+              <div class="flex items-center gap-4">
+                <span
+                  class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/10 text-white"
+                >
+                  <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.7"
+                  >
+                    <circle cx="12" cy="12" r="9" />
+                    <path
+                      d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"
+                    />
+                  </svg>
+                </span>
+
+                <span class="flex flex-col gap-1">
+                  <span class="text-sm font-semibold text-white"
+                    >Collaboration à distance</span
+                  >
+                  <span class="text-sm text-gray-300"
+                    >Échanges et projets partout dans le monde</span
+                  >
+                </span>
+              </div>
+            </div>
+
+            <!-- RÉSEAUX SOCIAUX -->
+            <div>
+              <p
+                class="mb-4 text-xs font-semibold tracking-wider text-gray-400"
+              >
+                RETROUVONS-NOUS ET ÉCHANGEONS
+              </p>
+
+              <div class="flex gap-3">
+                <a
+                  href="https://www.linkedin.com/in/valdes-zoungla-5458a33a8/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn"
+                  class="flex h-11 w-11 items-center justify-center rounded-xl border border-white/20 text-gray-300 transition hover:border-[#d5ff32] hover:bg-[#d5ff32] hover:text-[#101729]"
+                >
+                  <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"
+                    />
+                  </svg>
+                </a>
+
+                <a
+                  href="https://github.com/valdes90lone"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub"
+                  class="flex h-11 w-11 items-center justify-center rounded-xl border border-white/20 text-gray-300 transition hover:border-[#d5ff32] hover:bg-[#d5ff32] hover:text-[#101729]"
+                >
+                  <svg class="h-5 w-5" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 .8a11.2 11.2 0 0 0-3.54 21.82c.56.1.76-.24.76-.54v-2.1c-3.1.68-3.76-1.31-3.76-1.31-.5-1.29-1.23-1.63-1.23-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.7 1.15 1.7 1.15.99 1.7 2.6 1.21 3.24.93.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.53 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.14-1.45 3.08-1.15 3.08-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.3-2.61 5.25-5.1 5.52.4.35.75 1.03.75 2.08v3.06c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"
+                    />
+                  </svg>
+                </a>
+                <a href="https://www.facebook.com/julio.zoungla/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="flex h-11 w-11 items-center justify-center rounded-xl border border-white/20 text-gray-300 transition hover:border-[#d5ff32] hover:bg-[#d5ff32] hover:text-[#101729]">
+                  <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- COLONNE DROITE : FORMULAIRE -->
+          <div
+            class="rounded-[28px] bg-white p-6 text-[#101729] shadow-2xl shadow-black/20 sm:p-9 lg:rounded-tr-[80px] lg:p-10"
+          >
+            <span class="text-xs font-bold tracking-wider text-blue-600">
+              PRENONS CONTACT
+            </span>
+
+            <h3 class="mt-3 text-2xl font-bold tracking-tight sm:text-3xl">
+              Parlez-moi de votre projet.
+            </h3>
+
+            <p class="mt-3 text-sm leading-6 text-gray-500">
+              Quelques informations suffisent pour commencer notre échange.
+            </p>
+
+            <form id="contact-form" class="mt-8 space-y-5">
+              <!-- NOM -->
+              <div>
+                <label
+                  for="contact-name"
+                  class="mb-2 block text-sm font-semibold text-gray-800"
+                >
+                  Votre nom
+                </label>
+
+                <input
+                  id="contact-name"
+                  name="name"
+                  type="text"
+                  autocomplete="name"
+                  placeholder="Ex. : Jean Dupont"
+                  required
+                  minlength="2"
+                  class="w-full rounded-xl border border-gray-200 bg-white px-4 py-4 text-sm text-gray-900 outline-none transition placeholder:text-gray-400 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10"
+                />
+              </div>
+
+              <!-- EMAIL -->
+              <div>
+                <label
+                  for="contact-email"
+                  class="mb-2 block text-sm font-semibold text-gray-800"
+                >
+                  Votre adresse e-mail
+                </label>
+
+                <input
+                  id="contact-email"
+                  name="email"
+                  type="email"
+                  autocomplete="email"
+                  placeholder="vous@exemple.com"
+                  required
+                  class="w-full rounded-xl border border-gray-200 bg-white px-4 py-4 text-sm text-gray-900 outline-none transition placeholder:text-gray-400 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10"
+                />
+              </div>
+
+              <!-- TYPE DE PROJET -->
+              <div>
+                <label
+                  for="contact-service"
+                  class="mb-2 block text-sm font-semibold text-gray-800"
+                >
+                  Quel est votre besoin ?
+                </label>
+
+                <select
+                  id="contact-service"
+                  name="service"
+                  required
+                  class="w-full rounded-xl border border-gray-200 bg-white px-4 py-4 text-sm text-gray-700 outline-none transition focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10"
+                >
+                  <option value="" disabled selected>
+                    Sélectionnez une prestation
+                  </option>
+                  <option value="Création de site vitrine">
+                    Création de site vitrine
+                  </option>
+                  <option value="Landing page">Création de landing page</option>
+                  <option value="Application web">
+                    Développement d'application web
+                  </option>
+                  <option value="Refonte de site web">
+                    Refonte de site web
+                  </option>
+                  <option value="Maintenance et amélioration">
+                    Maintenance et amélioration
+                  </option>
+                  <option value="Autre projet">Autre projet</option>
+                </select>
+              </div>
+
+              <!-- MESSAGE -->
+              <div>
+                <label
+                  for="contact-message"
+                  class="mb-2 block text-sm font-semibold text-gray-800"
+                >
+                  Parlez-moi de votre projet
+                </label>
+
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  rows="5"
+                  minlength="10"
+                  required
+                  placeholder="Présentez brièvement votre activité, votre besoin et vos objectifs..."
+                  class="w-full resize-y rounded-xl border border-gray-200 bg-white px-4 py-4 text-sm text-gray-900 outline-none transition placeholder:text-gray-400 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10"
+                ></textarea>
+              </div>
+
+              <!-- ERREUR -->
+              <p
+                id="contact-error"
+                class="hidden rounded-xl bg-red-50 px-4 py-3 text-sm text-red-600"
+                role="alert"
+              ></p>
+
+              <!-- BOUTON -->
+              <button
+                id="contact-submit"
+                type="submit"
+                class="flex w-full items-center justify-center gap-3 rounded-xl bg-green-600 px-6 py-4 text-sm font-bold text-white shadow-lg shadow-green-600/20 transition hover:-translate-y-0.5 hover:bg-green-700 hover:shadow-xl focus:outline-none focus:ring-4 focus:ring-green-500/30"
+              >
+                <svg
+                  class="h-5 w-5"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                >
+                  <path d="m22 2-7 20-4-9-9-4Z" />
+                  <path d="M22 2 11 13" />
+                </svg>
+
+                <span>Envoyer mon message</span>
+              </button>
+
+              <p class="text-center text-xs leading-6 text-gray-400">
+                Votre message sera préparé dans WhatsApp avec les informations
+                fournies. Il vous suffira de confirmer l'envoi dans
+                l'application.
+              </p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- SECTION : TESTIMONIALS -->
+
+    <!-- FOOTER -->
+    <footer class="portfolio-footer">
+      <div class="footer-container">
+        <!-- Présentation -->
+        <div class="footer-brand">
+          <a href="#hero" class="footer-logo"> JULIO<span>.</span> </a>
+
+          <p class="footer-description">
+            Développeur web passionné, je conçois des sites et des interfaces
+            modernes, responsives et utiles pour donner vie à vos projets
+            numériques.
+          </p>
+
+          <p class="footer-location">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+              <circle cx="12" cy="10" r="2.5" />
+            </svg>
+            Abomey-Calavi, Bénin
+          </p>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-column">
+          <h2 class="footer-heading">SERVICES</h2>
+          <ul class="footer-links">
+            <li><a href="#services">Création web</a></li>
+            <li><a href="#services">Refonte web</a></li>
+            <li><a href="#services">Interfaces interactives</a></li>
+            <li><a href="#pricing">Offres & tarifs</a></li>
+          </ul>
+        </div>
+
+        <!-- Navigation -->
+        <div class="footer-column">
+          <h2 class="footer-heading">NAVIGATION</h2>
+          <ul class="footer-links">
+            <li><a href="#hero">Accueil</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#services">Mes services</a></li>
+            <li><a href="#process">Mon processus</a></li>
+            <li><a href="#pricing">Tarifs</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-column footer-contact">
+          <h2 class="footer-heading">CONTACT</h2>
+          <ul class="footer-links">
+            <li>
+              <a href="mailto:vzoungla@gmail.com"> Email </a>
+            </li>
+            <li>
+              <a href="#pricing">Discuter d'un projet</a>
+            </li>
+            <li>
+              <span>Abomey-Calavi, Bénin</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Bas du footer -->
+      <div class="footer-bottom">
+        <p class="footer-copyright">
+          © <span id="current-year">2026</span> Julio. Tous droits réservés.
+        </p>
+
+        <div class="footer-socials" aria-label="Réseaux sociaux">
+          <!-- Remplace les # par tes véritables liens -->
+          <a
+            href="https://www.linkedin.com/in/valdes-zoungla-5458a33a8/"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="LinkedIn"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M5.2 3.5a2.2 2.2 0 1 0 0 4.4 2.2 2.2 0 0 0 0-4.4ZM3.4 9.5h3.7v11H3.4v-11Zm6 0H13v1.5h.1c.5-.9 1.7-1.8 3.5-1.8 3.7 0 4.4 2.4 4.4 5.5v5.8h-3.7v-5.2c0-1.2 0-2.8-1.8-2.8s-2.1 1.3-2.1 2.7v5.3H9.4v-11Z"
+              />
+            </svg>
+          </a>
+
+          <a
+            href="https://github.com/valdes90lone"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="GitHub"
+          >
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 .8a11.2 11.2 0 0 0-3.5 21.8c.6.1.8-.2.8-.6v-2.1c-3.3.7-4-1.4-4-1.4-.5-1.3-1.3-1.6-1.3-1.6-1.1-.8.1-.8.1-.8 1.2.1 1.8 1.2 1.8 1.2 1.1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.8 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8.1 3.1.8.8 1.2 1.9 1.2 3.2 0 4.5-2.7 5.5-5.3 5.8.4.4.8 1.1.8 2.2V22c0 .4.2.7.8.6A11.2 11.2 0 0 0 12 .8Z"
+              />
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/julio.zoungla/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.4 21v-8h2.7l.4-3.1h-3.1V8c0-.9.3-1.6 1.6-1.6h1.7V3.6c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5v1.9H7V13h2.7v8h3.7Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+
+    <script type="module" src="/src/js/main.js"></script>
+  
