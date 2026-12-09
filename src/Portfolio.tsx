@@ -1,6 +1,6 @@
 import React from "react";
 import parse, { domToReact } from "html-react-parser";
-import type { Element, DOMNode } from "html-react-parser";
+import type { HTMLReactParserOptions } from "html-react-parser";
 import markup from "./content/portfolio.html?raw";
 
 type SectionProps={children?:React.ReactNode};
@@ -12,9 +12,9 @@ const sectionMap:Record<string,React.ComponentType<SectionProps>>={
  "projects-section":Projects,"testimonials-section":Testimonials,"faq":FAQ,"contact":Contact,"portfolio-footer":Footer
 };
 function renderPortfolio(){
- const options={replace(node:DOMNode){
+ const options:HTMLReactParserOptions={replace(node){
   if(node.type!=="tag") return;
-  const el=node as Element;
+  const el=node as unknown as {attribs:Record<string,string>;children:Parameters<typeof domToReact>[0]};
   const classes=(el.attribs.class??"").split(/\s+/);
   const key=classes.find(name=>name in sectionMap)??(el.attribs.id&&el.attribs.id in sectionMap?el.attribs.id:undefined);
   if(!key)return;
