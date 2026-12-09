@@ -4657,3 +4657,18 @@ body :is(h1, h2, h3, h4, h5, h6) span:not(.no-accent) {
 .project-carousel.swiper .swiper-wrapper,.testimonial-stage.swiper .swiper-wrapper{align-items:stretch}
 .project-carousel.swiper .project-slide,.testimonial-stage.swiper .testimonial-card{position:relative!important;inset:auto!important;width:100%!important;opacity:1!important;visibility:visible!important;transform:none!important;display:grid!important;flex-shrink:0}
 .project-carousel.swiper .swiper-slide,.testimonial-stage.swiper .swiper-slide{height:auto}
+
+/* Navigation tactile du carrousel de témoignages */
+.testimonial-stage {
+  cursor: grab;
+  touch-action: pan-y;
+  user-select: none;
+}
+
+.testimonial-stage.is-grabbing {
+  cursor: grabbing;
+}
+
+.testimonial-card[aria-hidden="true"] {
+  user-select: none;
+}
