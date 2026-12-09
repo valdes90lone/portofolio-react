@@ -1,7 +1,11 @@
 import React from "react";
 import parse, { domToReact } from "html-react-parser";
 import type { HTMLReactParserOptions } from "html-react-parser";
-import markup from "./content/portfolio.html?raw";
+import rawMarkup from "./content/portfolio.html?raw";
+
+// Git peut convertir les fins de ligne en CRLF sous Windows.
+// html-react-parser interprète mal ces caractères dans certains cas.
+const markup = rawMarkup.replace(/\r\n?/g, "\n");
 import { Header, MobileSidebar, Hero, About, Services, Pricing, Process, Projects, Testimonials, FAQ, Contact, Footer } from "./components/sections";
 
 type SectionProps = { children?: React.ReactNode };
