@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import type { PointerEvent as ReactPointerEvent } from "react";
 
 const testimonials = [
   {
@@ -44,14 +45,14 @@ export default function Testimonials() {
     return () => window.clearInterval(timer);
   }, [paused]);
 
-  const startDrag = (event: React.PointerEvent<HTMLDivElement>) => {
+  const startDrag = (event: ReactPointerEvent<HTMLDivElement>) => {
     if ((event.target as HTMLElement).closest("button, a, input, select, textarea")) return;
     if (event.pointerType === "mouse" && event.button !== 0) return;
     pointerStart.current = { x: event.clientX, y: event.clientY, id: event.pointerId };
     stageRef.current?.classList.add("is-grabbing");
   };
 
-  const endDrag = (event: React.PointerEvent<HTMLDivElement>) => {
+  const endDrag = (event: ReactPointerEvent<HTMLDivElement>) => {
     const start = pointerStart.current;
     if (!start || start.id !== event.pointerId) return;
     pointerStart.current = null;
