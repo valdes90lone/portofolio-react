@@ -1,7 +1,7 @@
 import { heroData } from "../../data/data";
 export default function Hero() {
   return <section className="page-section hero" id="hero" aria-label="Présentation">
-    <img className="fixed -z-2 top-0 -right-20 h-full object-cover hero__portrait" src={heroData.portrait} alt="Portrait de Julio avec son ordinateur" fetchPriority="high" />
+    <img className="absolute top-0 right-0 h-full object-cover hero__portrait" src={heroData.portrait} alt="Portrait de Julio avec son ordinateur" fetchPriority="high" />
     <div className="hero__intro">
       <div className="hero__identity hero-animate" aria-label="Identité professionnelle">
         <span className="badge badge-outline hero__badge hero__badge--name">{heroData.name}</span>
