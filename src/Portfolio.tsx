@@ -1,0 +1,26 @@
+import React from "react";
+import parse, { domToReact } from "html-react-parser";
+import type { Element, DOMNode } from "html-react-parser";
+import markup from "./content/portfolio.html?raw";
+
+type SectionProps={children?:React.ReactNode};
+const passthrough=({children}:SectionProps)=><>{children}</>;
+export const Header=passthrough, MobileSidebar=passthrough, Hero=passthrough, About=passthrough, Services=passthrough, Pricing=passthrough, Process=passthrough, Projects=passthrough, Testimonials=passthrough, FAQ=passthrough, Contact=passthrough, Footer=passthrough;
+const sectionMap:Record<string,React.ComponentType<SectionProps>>={
+ "site-header":Header,"mobile-sidebar":MobileSidebar,"hero":Hero,"expertise-section":About,
+ "services-section":Services,"pricing-section":Pricing,"process-section":Process,
+ "projects-section":Projects,"testimonials-section":Testimonials,"faq":FAQ,"contact":Contact,"portfolio-footer":Footer
+};
+function renderPortfolio(){
+ const options={replace(node:DOMNode){
+  if(node.type!=="tag") return;
+  const el=node as Element;
+  const classes=(el.attribs.class??"").split(/\s+/);
+  const key=classes.find(name=>name in sectionMap)??(el.attribs.id&&el.attribs.id in sectionMap?el.attribs.id:undefined);
+  if(!key)return;
+  const Component=sectionMap[key];
+  return React.createElement(Component,{key:el.attribs.id??key},domToReact(el.children,options));
+ }};
+ return parse(markup,options);
+}
+export default function Portfolio(){return <>{renderPortfolio()}</>;}
