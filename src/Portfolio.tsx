@@ -2,10 +2,8 @@ import React from "react";
 import parse, { domToReact } from "html-react-parser";
 import type { HTMLReactParserOptions } from "html-react-parser";
 import markup from "./content/portfolio.html?raw";
+import { Header, MobileSidebar, Hero, About, Services, Pricing, Process, Projects, Testimonials, FAQ, Contact, Footer } from "./components/sections";
 
-type SectionProps={children?:React.ReactNode};
-const passthrough=({children}:SectionProps)=><>{children}</>;
-export const Header=passthrough, MobileSidebar=passthrough, Hero=passthrough, About=passthrough, Services=passthrough, Pricing=passthrough, Process=passthrough, Projects=passthrough, Testimonials=passthrough, FAQ=passthrough, Contact=passthrough, Footer=passthrough;
 const sectionMap:Record<string,React.ComponentType<SectionProps>>={
  "site-header":Header,"mobile-sidebar":MobileSidebar,"hero":Hero,"expertise-section":About,
  "services-section":Services,"pricing-section":Pricing,"process-section":Process,
