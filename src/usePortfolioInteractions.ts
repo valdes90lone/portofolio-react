@@ -2,10 +2,11 @@ import { useEffect } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Swiper from "swiper";
+import type { SwiperOptions } from "swiper/types";
 import { Autoplay, Navigation, Pagination, A11y, Keyboard } from "swiper/modules";
 gsap.registerPlugin(ScrollTrigger);
 const reduced=()=>window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-function setupSwiper(container:HTMLElement,selector:string,options:ConstructorParameters<typeof Swiper>[1]){
+function setupSwiper(container:HTMLElement,selector:string,options:SwiperOptions){
  const slides=Array.from(container.querySelectorAll<HTMLElement>(selector));
  if(!slides.length)return null;
  let wrapper=container.querySelector<HTMLElement>(":scope > .swiper-wrapper");
