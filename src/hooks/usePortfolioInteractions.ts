@@ -18,11 +18,17 @@ export function usePortfolioInteractions(){
  useEffect(()=>{
   const cleanups:Array<()=>void>=[];
   const toggle=document.getElementById("nav-toggle"),close=document.getElementById("nav-close"),sidebar=document.getElementById("mobile-sidebar"),overlay=document.getElementById("nav-overlay");
-  const open=()=>{if(!sidebar||!toggle||!overlay)return;sidebar.classList.add("is-open");overlay.classList.add("is-visible");toggle.setAttribute("aria-expanded","true");sidebar.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";close?.focus();};
-  const shut=()=>{if(!sidebar||!toggle||!overlay)return;sidebar.classList.remove("is-open");overlay.classList.remove("is-visible");toggle.setAttribute("aria-expanded","false");sidebar.setAttribute("aria-hidden","true");document.body.style.overflow="";};
-  const esc=(e:KeyboardEvent)=>{if(e.key==="Escape")shut();};
-  toggle?.addEventListener("click",open);close?.addEventListener("click",shut);overlay?.addEventListener("click",shut);sidebar?.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener("click",shut));document.addEventListener("keydown",esc);
-  cleanups.push(()=>{toggle?.removeEventListener("click",open);close?.removeEventListener("click",shut);overlay?.removeEventListener("click",shut);document.removeEventListener("keydown",esc);document.body.style.overflow="";});
+  let previousOverflow="";
+  const open=()=>{if(!sidebar||!toggle||!overlay||sidebar.classList.contains("is-open"))return;previousOverflow=document.body.style.overflow;sidebar.classList.add("is-open");overlay.classList.add("is-visible");toggle.setAttribute("aria-expanded","true");sidebar.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";close?.focus();};
+  const shut=()=>{if(!sidebar||!toggle||!overlay||!sidebar.classList.contains("is-open"))return;sidebar.classList.remove("is-open");overlay.classList.remove("is-visible");toggle.setAttribute("aria-expanded","false");sidebar.setAttribute("aria-hidden","true");document.body.style.overflow=previousOverflow;};
+  const closeAndFocus=()=>{shut();toggle?.focus();};
+  const esc=(e:KeyboardEvent)=>{if(e.key==="Escape")closeAndFocus();};
+  const resize=()=>{if(window.innerWidth>900)closeAndFocus();};
+  const mobileLinks=Array.from(sidebar?.querySelectorAll<HTMLAnchorElement>('a[href^="#"]')??[]);
+  toggle?.addEventListener("click",open);close?.addEventListener("click",closeAndFocus);overlay?.addEventListener("click",closeAndFocus);
+  mobileLinks.forEach(link=>link.addEventListener("click",shut));
+  document.addEventListener("keydown",esc);window.addEventListener("resize",resize);
+  cleanups.push(()=>{toggle?.removeEventListener("click",open);close?.removeEventListener("click",closeAndFocus);overlay?.removeEventListener("click",closeAndFocus);mobileLinks.forEach(link=>link.removeEventListener("click",shut));document.removeEventListener("keydown",esc);window.removeEventListener("resize",resize);document.body.style.overflow=previousOverflow;});
   const links=Array.from(document.querySelectorAll<HTMLAnchorElement>('.desktop-nav a[href^="#"],.mobile-sidebar__nav a[href^="#"]'));
   const targets=links.map(a=>document.querySelector<HTMLElement>(a.hash)).filter((x):x is HTMLElement=>!!x);
   const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(!entry.isIntersecting)return;links.forEach(a=>{const active=a.hash==="#"+entry.target.id;a.classList.toggle("is-active",active);if(active)a.setAttribute("aria-current","location");else a.removeAttribute("aria-current");});}),{rootMargin:"-35% 0px -55% 0px"});
