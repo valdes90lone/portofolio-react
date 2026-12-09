@@ -16,7 +16,7 @@ export const heroData = {
   accent: "qui font avancer",
   ending: "votre activité.",
   description: "Je suis Julio ZOUNGLA, développeur web. J'accompagne les entrepreneurs et les marques dans la création de sites modernes, utiles et adaptés à leurs objectifs.",
-  portrait: "https://raw.githubusercontent.com/valdes90lone/portofolio-template/main/public/assets/herome.png",
+  portrait: "/assets/herome.png",
   primaryAction: { label: "Parlons de votre projet", href: "#contact" },
   secondaryAction: { label: "Voir mes réalisations", href: "#projects" },
 };
@@ -83,9 +83,9 @@ export const projectsData = {
   accent: "DES SOLUTIONS.",
   description: "Trois projets qui illustrent ma manière de transformer des besoins concrets en expériences web soignées et fonctionnelles.",
   projects: [
-    { id: "antipas", number: "01", category: "01 / SITE VITRINE", title: "Portfolio professionnel", accent: "Antipas OKE", description: "Un portfolio élégant pour un rédacteur publicitaire indépendant : présenter ses services, mettre en valeur ses réalisations et simplifier la prise de contact.", image: "https://raw.githubusercontent.com/valdes90lone/portofolio-template/main/public/assets/projects/antipas-preview.png", imageAlt: "Aperçu du portfolio professionnel Antipas OKE", technologies: ["React", "Tailwind CSS", "Responsive"], liveUrl: "https://antipasoke.vercel.app/", githubUrl: "https://github.com/valdes90lone/portofolio-antipas" },
-    { id: "barbershop", number: "02", category: "02 / SITE WEB", title: "Barbershop", accent: "Expérience salon", description: "Une interface immersive pour un salon de coiffure, avec une attention portée à la présentation des services, au responsive design et aux animations.", image: "https://raw.githubusercontent.com/valdes90lone/portofolio-template/main/public/assets/projects/barbershop-preview.png", imageAlt: "Aperçu du site web Barbershop", technologies: ["HTML", "Tailwind CSS", "JavaScript", "GSAP"], liveUrl: "https://sitebarbershop.vercel.app/", githubUrl: "https://github.com/valdes90lone/babershop-tailwind" },
-    { id: "refuge", number: "03", category: "03 / SITE VITRINE", title: "Le Refuge", accent: "Hospitalité & découverte", description: "Un site vitrine qui met en scène l'ambiance du lieu, ses espaces, ses spécialités et les informations utiles pour préparer une visite.", image: "https://raw.githubusercontent.com/valdes90lone/portofolio-template/main/public/assets/projects/refuge-preview.png", imageAlt: "Aperçu du site Le Refuge", technologies: ["HTML", "CSS", "JavaScript"], liveUrl: "https://barlerefuge.vercel.app/", githubUrl: "https://github.com/valdes90lone/le-refuge-display" },
+    { id: "antipas", number: "01", category: "01 / SITE VITRINE", title: "Portfolio professionnel", accent: "Antipas OKE", description: "Un portfolio élégant pour un rédacteur publicitaire indépendant : présenter ses services, mettre en valeur ses réalisations et simplifier la prise de contact.", image: "/assets/projects/antipas-preview.png", imageAlt: "Aperçu du portfolio professionnel Antipas OKE", technologies: ["React", "Tailwind CSS", "Responsive"], liveUrl: "https://antipasoke.vercel.app/", githubUrl: "https://github.com/valdes90lone/portofolio-antipas" },
+    { id: "barbershop", number: "02", category: "02 / SITE WEB", title: "Barbershop", accent: "Expérience salon", description: "Une interface immersive pour un salon de coiffure, avec une attention portée à la présentation des services, au responsive design et aux animations.", image: "/assets/projects/barbershop-preview.png", imageAlt: "Aperçu du site web Barbershop", technologies: ["HTML", "Tailwind CSS", "JavaScript", "GSAP"], liveUrl: "https://sitebarbershop.vercel.app/", githubUrl: "https://github.com/valdes90lone/babershop-tailwind" },
+    { id: "refuge", number: "03", category: "03 / SITE VITRINE", title: "Le Refuge", accent: "Hospitalité & découverte", description: "Un site vitrine qui met en scène l'ambiance du lieu, ses espaces, ses spécialités et les informations utiles pour préparer une visite.", image: "/assets/projects/refuge-preview.png", imageAlt: "Aperçu du site Le Refuge", technologies: ["HTML", "CSS", "JavaScript"], liveUrl: "https://barlerefuge.vercel.app/", githubUrl: "https://github.com/valdes90lone/le-refuge-display" },
   ],
 };
 
