@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay, EffectCoverflow, A11y } from "swiper/modules";
+import { Autoplay, EffectCreative, A11y } from "swiper/modules";
 import type { Swiper as SwiperInstance } from "swiper";
 import "swiper/css";
-import "swiper/css/effect-coverflow";
+import "swiper/css/effect-creative";
 import { testimonialsData } from "../../data/data";
 
 export default function Testimonials() {
@@ -25,21 +25,30 @@ export default function Testimonials() {
 
         <Swiper
           className="testimonial-stage"
-          modules={[Autoplay, EffectCoverflow, A11y]}
+          modules={[Autoplay, EffectCreative, A11y]}
           onSwiper={setSwiper}
           onSlideChange={(instance) => setActiveIndex(instance.realIndex)}
-          effect="coverflow"
+          effect="creative"
           centeredSlides
           slidesPerView="auto"
           loop={testimonialsData.length > 2}
           grabCursor
           watchSlidesProgress
-          coverflowEffect={{
-            rotate: 8,
-            stretch: -55,
-            depth: 120,
-            modifier: 1,
-            slideShadows: false,
+          creativeEffect={{
+            limitProgress: 1,
+            perspective: true,
+            prev: {
+              translate: ["30%", 0, -100],
+              rotate: [0, 0, -8],
+              scale: 0.94,
+              opacity: 0.62,
+            },
+            next: {
+              translate: ["-30%", 0, -100],
+              rotate: [0, 0, 8],
+              scale: 0.94,
+              opacity: 0.62,
+            },
           }}
           autoplay={reducedMotion ? false : {
             delay: 5500,
