@@ -36,3 +36,7 @@ Les textes, liens et tarifs sont conservés depuis le portfolio HTML initial. Le
 ## Note de migration
 
 Le balisage de chaque section est rendu à travers un composant React nommé, mais le HTML d'origine est conservé dans un fichier de contenu pendant cette première migration pour préserver fidèlement l'ensemble des sections et détails. Les composants peuvent ensuite être extraits progressivement en JSX typé, sans changer le design.
+
+
+## Images
+Les images d'origine sont actuellement référencées depuis le dépôt source public (`portofolio-template`) pour éviter toute perte d'asset pendant cette migration. Pour rendre le projet autonome, télécharge les images du dossier `public/assets` du dépôt source dans le même chemin du nouveau dépôt, puis remplace les URL `raw.githubusercontent.com` par `/assets/` dans `src/content/portfolio.html`.
