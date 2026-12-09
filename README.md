@@ -32,4 +32,4 @@ npm run build
 Modifie les constantes dans `src/data/data.ts`. Les composants importent les données et affichent les collections avec `map()`. Le numéro WhatsApp et l'adresse e-mail sont dans `contactData`.
 
 ## Images
-Les visuels sont temporairement servis depuis le dépôt source public `portofolio-template` avec GitHub Raw. Le dépôt source est conservé intact. Pour rendre ce dépôt totalement autonome, copie les images dans `public/assets` puis remplace les URL dans `src/data/data.ts`.
+Les portraits et aperçus de projets du portfolio sont copiés dans `public/assets` : ils sont servis localement par Vite. Les photos de témoignages restent des URL distantes configurées dans `testimonialsData`.
